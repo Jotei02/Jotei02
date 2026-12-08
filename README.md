@@ -1,94 +1,27 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Welcome%20to%20My%20GitHub!&fontSize=35&fontColor=ffffff)
+# Himanshu Dhakad
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=F7F7F7&center=true&vCenter=true&width=500&height=50&lines=Machine+Learning+%7C+Data+Science+%7C+Computer+Vision+%7C+MLOps;Passionate+about+AI+and+Automation!" />
-</p>
+Data Scientist at Dozee, working on contactless remote patient monitoring. B.Tech from IIT Bombay (2025).
 
----
+I build ML for biomedical signals (BCG, ECG, PPG): self-supervised representation learning, clinical early-warning models, and the production services that run them. Outside work, I build local LLM and RAG systems and focus on careful evaluation.
 
-## 🚀 About Me
+## Featured projects
 
-### Hi, I'm Himanshu Dhakad 👋
+- **[ML Research Assistant](https://github.com/Jotei02/ml-research-assistant)**: a fully local agentic RAG system over arXiv papers, built with LangChain, Ollama and ChromaDB. It has a gold-set evaluation suite: Hit@5 went from 0.49 to 0.71, and 79.6% of answers are judged correct.
+- **[Real-Time Human Activity Recognition](https://github.com/Jotei02/human-activity-recognition)**: a Dockerized streaming inference service built with FastAPI and ONNX Runtime. It was load-tested to 800 simulated users at 20.6 ms p99 latency, and ONNX gave a 4.7–19× speedup.
 
-- 🔬 Machine Learning Enthusiast with hands-on experience in **ML, Data Science, and MLOps**.
-- 💡 Passionate about solving real-world problems using AI.
-- 🏆 Achieved high performance in **Kaggle Competitions** and ML projects.
-- 📚 Open to collaborations and always excited to learn!
+## At work
 
----
+- **Early Warning Score:** a patient-deterioration model from under-mattress BCG, built with transformer embeddings and an LSTM. It runs as a live service that scores patients every hour.
+- **Self-supervised BCG learning:** wav2vec2-style pretraining on 11.5M signal windows, plus an evaluation framework the team uses to select models.
+- **Cuffless blood pressure research:** signal-timing features and CNN-LSTM models on synchronized ECG, BCG and PPG data.
 
-## 🛠️ Technologies & Tools
+## Tech
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,mysql,postgres,mongodb,docker,git,github,vscode&theme=dark" />
-</p>
+- **Languages:** Python, C++, SQL, Bash
+- **ML:** PyTorch, scikit-learn, XGBoost, Hugging Face, time-series modeling, self-supervised learning
+- **LLMs:** LangChain, LangGraph, Ollama, RAG, ChromaDB, pgvector, Whisper
+- **Serving:** FastAPI, ONNX Runtime, Docker, SQLite, PostgreSQL, MLflow
 
----
+## Contact
 
-## 📌 Featured Projects
-
-### 🔥 What’s Cooking? Cuisine Classification
-- 🏆 Kaggle Competition Top 10 leaderboard!
-- 📊 Optimized SVM for **82% accuracy**.
-- 🔍 Improved accuracy by **1% using TF-IDF Vectorizer**.
-
-### 🚦 German Traffic Sign Recognition
-- 📈 Achieved **98% accuracy** using CNNs with TensorFlow.
-- 🎨 Implemented **data augmentation** to prevent overfitting.
-- 🏎️ Optimized **Adam optimizer** for efficiency.
-
-### 🏆 CartPole Control with Hybrid RL
-- 🏁 Combined **A2C algorithm** with **Evolutionary Strategies**.
-- ⚡ **15% faster** training time.
-- 🎯 Consistent **reward maximization**.
-
-### 🐍 Snake Game Using Genetic Algorithm
-- 🧬 Evolved **neural network weights** using Genetic Algorithm.
-- 📈 Achieved **high performance with max game score**.
-- 🕹️ Developed an **autonomous Snake Game AI**.
-
----
-
-## 🌟 Achievements & Experience
-
-- 🏅 **Machine Learning Intern @ Tigbat Industries**
-  - 📈 Built **battery cycle life prediction model** with **87% accuracy**.
-  - 🔍 Performed feature engineering on **battery degradation data**.
-  - 🛠️ Optimized **RandomForest & XGBoost models**.
-
-- 🎯 **Competitive Programming & AI Development**
-  - 💡 Custom implementation of ML algorithms.
-  - 🚀 Developed **API Rate Limiting, QR-based File Transfer, CLI tools**.
-  - 📊 Strong background in **Graph Algorithms & Data Structures**.
-
----
-
-## 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YourGitHubUsername&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YourGitHubUsername&theme=radical" />
-</p>
-
----
-
-## 📫 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/yourprofile" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://yourwebsite.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=web&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center">⭐️ Star this repository if you find it inspiring! ⭐️</p>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer)
+[LinkedIn](https://www.linkedin.com/in/himanshu-dhakad-760636244) · [himanshu.dhakad0210@gmail.com](mailto:himanshu.dhakad0210@gmail.com)
